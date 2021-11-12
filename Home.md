@@ -1,0 +1,3 @@
+Even though this is unnecessary, this is the official wiki for EpicAdventscalendar!
+
+Maybe later you are going to find _something_ in here...
